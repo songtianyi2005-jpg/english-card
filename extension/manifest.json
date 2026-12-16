@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "我的单词收集器",
+  "version": "1.0",
+  "description": "一键抓取网页单词和语境",
+  "permissions": ["activeTab", "scripting", "contextMenus"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
