@@ -145,6 +145,18 @@ Streamlit 前端 `app.py` 负责后续复习：
 
 ![Streamlit 复习页面](assets/step4-review-page.png)
 
+### 跨设备复习（手机 / 平板 / 电脑）
+
+Streamlit 复习页面本质上是运行在服务端的 Web 网页。只要 `app.py` 启动并对外可访问（例如部署到 Streamlit Community Cloud、服务器或其他托管平台），手机、平板和电脑都可以通过浏览器打开同一个复习页面。
+
+因此可以形成这样的跨端使用流程：
+
+- 在电脑浏览器里用插件划词，结合语境生成释义并存入 Supabase
+- 在手机或平板浏览器中打开 Streamlit 复习页面，直接复习同一份学习库
+- 复习结果（忘记了 / 记住了）同样写回 Supabase，各端数据保持一致
+
+如果在云端部署 `app.py`，记得在部署平台的环境变量中配置 `SUPABASE_URL` 和 `SUPABASE_KEY`，而不要依赖本地的 `.env` 文件。
+
 ---
 
 ## 六、备选方案：不依赖浏览器的命令行收集方式
