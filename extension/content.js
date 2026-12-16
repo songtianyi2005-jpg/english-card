@@ -12,14 +12,14 @@
    * ①  配置区（只改这里）
    * ================================================================ */
   const CONFIG = {
-    // ---- Supabase（原样保留，无需改动）----
-    SUPABASE_URL: "https://vosqmnkkytkijfgeagsu.supabase.co",
-    SUPABASE_KEY: "sb_publishable_Iq0Co3ui8Hvfys_nRHlMmg_qt8wbGL9",
+    // ---- Supabase（URL 和 KEY 需自行获得并填入）----
+    SUPABASE_URL: "",
+    SUPABASE_KEY: "",
     TABLE_NAME: "words",
 
-    // 👇👇👇 【只需要填这一行】DeepSeek API Key，以 sk- 开头
+    // 👇👇👇 【需要填这一行】DeepSeek API Key，以 sk- 开头
     DEEPSEEK_KEY: "",
-    // 👆👆👆 【只需要填这一行】
+    // 👆👆👆 【需要填这一行】
 
     DEEPSEEK_MODEL: "deepseek-chat",
     DEEPSEEK_API: "https://api.deepseek.com/chat/completions",
